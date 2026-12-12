@@ -1,0 +1,14 @@
+/* Design tokens — Janiya Craft Brand Blueprint */
+:root{
+  --rose:#D9728A; --rose-deep:#B14A66; --blush:#F9DDE1; --milk:#FFF9F6; --plum:#4A3347;
+  --plum-soft:#7A6377;
+  --bloom:#D9728A; --charm:#C3B1E1; --stitch:#A9C4A2; --tiny:#F5DC8E; --gift:#F6B396; --diy:#ACD3E4;
+  --accent:var(--rose);
+  --font-script:"Parisienne",cursive; --font-display:"DM Serif Display",Georgia,serif;
+  --font-body:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fs-body:1rem; --fs-lead:clamp(1.05rem,.98rem + .4vw,1.25rem);
+  --fs-h2:clamp(1.9rem,1.4rem + 2.2vw,3rem); --fs-h1:clamp(2.5rem,1.6rem + 4.6vw,5rem);
+  --r-sm:12px; --r-md:20px; --r-lg:32px; --r-pill:999px;
+  --space:clamp(3.5rem,2.5rem + 5vw,7rem); --gutter:clamp(1.25rem,4vw,2.5rem); --max:1120px;
+  --stitch-line:2px dashed color-mix(in srgb,var(--rose) 70%,transparent);
+}

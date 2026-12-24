@@ -17,17 +17,17 @@
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Parisienne&family=Poppins:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Janiya Craft","slogan":"Dirangkai dengan hati, dibuat untukmu.","telephone":"+6282277975068","email":"fitrihandayani051299@gmail.com","sameAs":["https://instagram.com/janiyacraft","https://facebook.com/janiyabridges"],"founder":{"@id":"#fitri"},"areaServed":"ID"},{"@type":"Person","@id":"#fitri","name":"Fitri Handayani","jobTitle":"Creative Educator","address":{"@type":"PostalAddress","addressLocality":"Kotapinang","addressRegion":"Sumatera Utara","addressCountry":"ID"}}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Parisienne&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Janiya Craft","slogan":"Dirangkai dengan hati, dibuat untukmu.","telephone":"+6282277975068","email":"fitrihandayani051299@gmail.com","founder":{"@id":"#fitri"},"areaServed":"ID"},{"@type":"Person","@id":"#fitri","name":"Fitri Handayani","jobTitle":"Creative Educator","address":{"@type":"PostalAddress","addressLocality":"Kotapinang","addressRegion":"Sumatera Utara","addressCountry":"ID"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Lewati ke konten</a>
 <header class="header"><div class="container header__bar">
-  <a class="header__logo" href="#beranda" aria-label="Janiya Craft, beranda"><img src="assets/img/logo-horizontal.webp" width="200" height="62" alt="Janiya Craft"></a>
+  <a class="header__logo" href="#beranda" aria-label="Janiya Craft, beranda"><img src="assets/img/logo-horizontal.webp" width="124" height="38" alt="Janiya Craft"></a>
   <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
   <nav class="nav" id="nav" aria-label="Utama">
-    <a href="#koleksi">Koleksi</a><a href="#portofolio">Portofolio</a><a href="#tentang">Tentang Fitri</a><a href="#pesan">Cara pesan</a><a href="#kontak">Kontak</a>
+    <a href="#galeri">Galeri</a><a href="#alur-pesan">Alur pesan</a><a href="#hubungi">Hubungi</a><a href="tentang.html">Tentang Saya</a>
   </nav>
 </div></header>
 
@@ -37,7 +37,7 @@
     <p class="script">Dirangkai dengan hati, dibuat untukmu.</p>
     <h1>Hadiah kecil, makna besar.</h1>
     <p class="hero__lead">Buket, gelang, jahitan, aksesori, dan hampers buatan tangan. Warna, nama, dan pesannya bisa kamu sesuaikan.</p>
-    <div class="hero__actions"><a class="btn btn--primary" data-wa href="https://wa.me/+6282277975068">Pesan lewat WhatsApp</a><a class="btn btn--ghost" href="#koleksi">Lihat koleksi</a></div>
+    <div class="hero__actions"><a class="btn btn--primary" data-wa href="https://wa.me/6282277975068">Pesan lewat WhatsApp</a><a class="btn btn--ghost" href="#galeri">Lihat galeri</a></div>
   </div>
   <div class="hero__art"><img src="assets/img/emblem.webp" width="720" height="649" alt="Dua tangan menangkup hati berjahit, lambang Janiya Craft" fetchpriority="high"></div>
 </div></section>
@@ -54,61 +54,32 @@
   </ul>
 </div></section>
 
-<section class="section" id="koleksi" aria-labelledby="h-koleksi"><div class="container">
-  <div class="section__head"><h2 id="h-koleksi">Koleksi</h2></div>
-  <div class="notice" role="status">
-    <p><strong>Katalog sedang dalam pengembangan</strong>Foto dan harga produk segera tampil di sini. Sementara itu, tanyakan produk yang kamu cari lewat WhatsApp.</p>
-    <a class="btn btn--primary" data-wa href="https://wa.me/+6282277975068">Tanya katalog</a>
-  </div>
+<section class="section" id="galeri" aria-labelledby="h-koleksi"><div class="container">
+  <div class="section__head"><h2 id="h-koleksi">Galeri</h2><p id="koleksi-desc" aria-live="polite">Buket untuk setiap momen manis, dari bunga, cokelat dan snack, sampai uang dan boneka wisuda. Pilih favoritmu, lalu sesuaikan warna, isi, dan ucapannya.</p></div>
   <div class="tabs" role="tablist" aria-label="Pilih lini produk">
-    <button class="tab" role="tab" data-color="#D9728A" data-code="BLM">Bloom</button>
-    <button class="tab" role="tab" data-color="#C3B1E1" data-code="CHR">Charm</button>
-    <button class="tab" role="tab" data-color="#A9C4A2" data-code="STC">Stitch</button>
-    <button class="tab" role="tab" data-color="#F5DC8E" data-code="TNY">Tiny</button>
-    <button class="tab" role="tab" data-color="#F6B396" data-code="GFT">Gift</button>
-    <button class="tab" role="tab" data-color="#ACD3E4" data-code="DIY">DIY</button>
+    <button class="tab" role="tab" style="--c:#D9728A" data-code="BLM"><img src="assets/img/line-icons/bloom.webp" width="22" height="22" alt=""><span>Bloom</span></button>
+    <button class="tab" role="tab" style="--c:#C3B1E1" data-code="CHR"><img src="assets/img/line-icons/charm.webp" width="22" height="22" alt=""><span>Charm</span></button>
+    <button class="tab" role="tab" style="--c:#A9C4A2" data-code="STC"><img src="assets/img/line-icons/stitch.webp" width="22" height="22" alt=""><span>Stitch</span></button>
+    <button class="tab" role="tab" style="--c:#F5DC8E" data-code="TNY"><img src="assets/img/line-icons/tiny.webp" width="22" height="22" alt=""><span>Tiny</span></button>
+    <button class="tab" role="tab" style="--c:#F6B396" data-code="GFT"><img src="assets/img/line-icons/gift.webp" width="22" height="22" alt=""><span>Gift</span></button>
+    <button class="tab" role="tab" style="--c:#ACD3E4" data-code="DIY"><img src="assets/img/line-icons/diy.webp" width="22" height="22" alt=""><span>DIY</span></button>
   </div>
-  <ul class="grid" id="skeleton-grid" aria-label="Placeholder produk"><noscript><li>Katalog sedang dalam pengembangan.</li></noscript></ul>
+  <div class="filters" id="filters" role="group" aria-label="Kategori buket" hidden></div>
+  <p class="catalog-status" id="catalog-status" role="status"></p>
+  <ul class="grid" id="catalog-grid"><noscript><li>Aktifkan JavaScript untuk melihat katalog, atau tanyakan lewat WhatsApp.</li></noscript></ul>
 </div></section>
 
-<section class="section section--blush" id="portofolio" aria-labelledby="h-porto"><div class="container">
-  <div class="section__head"><h2 id="h-porto">Portofolio</h2><p>Karya Janiya Craft akan dikumpulkan di sini: kebutuhan klien, proses, dan hasilnya. Bagian ini sedang dalam pengembangan.</p></div>
-  <div class="work-grid" aria-hidden="true">
-    <div class="work"><div class="sk sk--img"></div><div class="sk sk--line sk--w85"></div><div class="sk sk--line sk--w60"></div></div>
-    <div class="work"><div class="sk sk--img"></div><div class="sk sk--line sk--w85"></div><div class="sk sk--line sk--w60"></div></div>
-    <div class="work"><div class="sk sk--img"></div><div class="sk sk--line sk--w85"></div><div class="sk sk--line sk--w60"></div></div>
-  </div>
-</div></section>
-
-<section class="section" id="tentang" aria-labelledby="h-fitri"><div class="container about">
-  <div class="portrait"><img src="assets/img/fitri-handayani.webp" width="720" height="720" alt="Fitri Handayani, pemilik Janiya Craft" loading="lazy"></div>
-  <div>
-    <p class="script">Pemilik Janiya Craft</p>
-    <h2 id="h-fitri">Fitri Handayani</h2>
-    <p class="role">Creative Educator · Educational Leader · Creative Thinker</p>
-    <p>Saya pendidik yang percaya bahwa kreativitas tidak punya batas. Sejak 2016 saya mengajar dari TK hingga SMA, dan kini juga memimpin sekolah dasar. Musik, tari, dan seni membuat kelas terasa hidup; Janiya Craft adalah cara saya membawa semangat itu ke benda-benda kecil yang dibuat dengan tangan.</p>
-    <ul class="chips" aria-label="Keahlian">
-      <li>Creative teaching</li><li>Educational leadership</li><li>Technology-based learning</li><li>Seni dan pertunjukan</li><li>Manajemen tim</li><li>Komunikasi dan kolaborasi</li>
-    </ul>
-    <ul class="timeline" aria-label="Perjalanan karier">
-      <li><b>Kepala Sekolah SD Swasta Islam Terpadu Daarussakinah</b><span>2025–2026</span></li>
-      <li><b>Guru SMA Swasta Islam Terpadu Daarussakinah</b><span>2023–2025</span></li>
-      <li><b>Guru SD dan SMP Swasta Islam Terpadu Daarussakinah</b><span>2018–2023</span></li>
-      <li><b>Guru TK Swasta Al Jannah</b><span>2016–2018</span></li>
-      <li><b>S1 Hukum Islam, Institut Agama Islam Daarul Ulum Asahan</b><span>2016–2020</span></li>
-    </ul>
-  </div>
-</div>
-<div class="container cards">
-  <div class="fact"><h3>Guru Paling Kreatif</h3><p>Penghargaan yang diterima beberapa kali pada periode 2020–2023.</p></div>
-  <div class="fact"><h3>Pelatih marching band dan tari</h3><p>Mengelola dan melatih kelompok marching band serta grup tari di Yayasan Pendidikan Daarussakinah.</p></div>
-  <div class="fact"><h3>Belajar dengan teknologi</h3><p>Memakai media digital agar pembelajaran lebih interaktif dan dekat dengan kehidupan siswa.</p></div>
-</div></section>
-
-<section class="section section--blush" id="pesan" aria-labelledby="h-pesan"><div class="container">
-  <div class="section__head"><h2 id="h-pesan">Cara pesan</h2></div>
+<section class="section section--blush" id="alur-pesan" aria-labelledby="h-pesan"><div class="container">
+  <div class="section__head"><h2 id="h-pesan">Alur pesan</h2></div>
   <ol class="steps">
-    <li>Chat dan cek jadwal</li><li>Konfirmasi desain</li><li>DP 50%</li><li>Produksi</li><li>Cek dan foto</li><li>Lunas dan kirim</li><li>Beri ulasan</li>
+    <li><div><h3>Tanya harga</h3><p>Pilih produk, lalu chat lewat WhatsApp untuk cek harga dan jadwal.</p></div></li>
+    <li><div><h3>Konfirmasi desain</h3><p>Sepakati warna, isi, dan ucapan. Revisi maksimal 2 kali.</p></div></li>
+    <li><div><h3>DP 50%</h3><p>Bayar uang muka setelah desain disetujui.</p></div></li>
+    <li><div><h3>Produksi</h3><p>Pesananmu dirangkai sesuai desain.</p></div></li>
+    <li><div><h3>Cek foto</h3><p>Kami kirim foto hasil jadi untuk kamu periksa.</p></div></li>
+    <li><div><h3>Konfirmasi</h3><p>Beri persetujuan bila hasilnya sudah sesuai.</p></div></li>
+    <li><div><h3>Pelunasan</h3><p>Bayar sisa tagihan sebelum pesanan dikirim.</p></div></li>
+    <li><div><h3>Pengiriman</h3><p>Pesanan dikirim. Rekam video saat membuka paket.</p></div></li>
   </ol>
   <h3>Pertanyaan umum</h3>
   <details><summary>Berapa lama pengerjaan?</summary><p>Estimasi disebutkan sebelum DP, sesuai jenis produk dan antrean. Pesanan mendesak dikenai biaya tambahan yang diinfokan di awal.</p></details>
@@ -117,14 +88,13 @@
   <details><summary>Bagaimana jika barang rusak atau tidak sesuai?</summary><p>Hubungi kami dalam 1×24 jam sejak diterima, sertakan video unboxing. Kami akan mengganti, memperbaiki, atau mengembalikan dana.</p></details>
 </div></section>
 
-<section class="section" id="kontak" aria-labelledby="h-kontak"><div class="container">
-  <div class="section__head"><h2 id="h-kontak">Kontak</h2><p>Pesanan, pertanyaan, dan kolaborasi semuanya lewat WhatsApp. Balasan setiap hari pukul 09.00–17.00.</p></div>
+<section class="section" id="hubungi" aria-labelledby="h-kontak"><div class="container">
+  <div class="section__head"><h2 id="h-kontak">Hubungi</h2><p>Pesanan, pertanyaan, dan kolaborasi semuanya lewat WhatsApp. Balasan setiap hari pukul 09.00–17.00.</p></div>
   <div class="contact">
-    <a data-wa href="https://wa.me/+6282277975068"><b>WhatsApp</b><span>Pesan dan konsultasi</span></a>
-    <a data-tel href="tel:+6282277975068"><b>Telepon</b><span>082277975068</span></a>
-    <a data-ig href="https://instagram.com/janiyacraft" rel="noopener" target="_blank"><b>Instagram</b><span>Janiya Craft</span></a>
-    <a data-fb href="https://facebook.com/janiyabridges" rel="noopener" target="_blank"><b>Facebook</b><span>Janiya Bridges</span></a>
-    <a data-mail href="mailto:fitrihandayani051299@gmail.com"><b>Email</b><span>fitrihandayani051299@gmail.com</span></a>
+    <a data-wa href="https://wa.me/6282277975068"><i class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 18.800z"/><path d="M9 8.5c0 3.5 3 6.500 6.5 6.500l1-1.6-2.300-1.100-.9 1c-1.3-.5-2.3-1.500-2.800-2.800l1-.9L10.4 7.300z"/></svg></i><b>WhatsApp</b><span>Pesan dan konsultasi</span></a>
+    <div><i class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M16.500 7.500h.01"/></svg></i><b>Instagram</b><span>Sedang diperbaiki</span></div>
+    <div><i class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.500 21v-7h2.500l.5-3h-3V9c0-1 .5-1.500 1.500-1.500h1.500V4.800c-.7-.1-1.400-.2-2.2-.2-2.3 0-3.800 1.400-3.800 3.900V11H9v3h2.500v7"/></svg></i><b>Facebook</b><span>Sedang diperbaiki</span></div>
+    <a data-mail href="mailto:fitrihandayani051299@gmail.com"><i class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.500" y="5.500" width="17" height="13" rx="3"/><path d="M5 8l7 5 7-5"/></svg></i><b>Email</b><span>fitrihandayani051299@gmail.com</span></a>
   </div>
 </div></section>
 </main>
@@ -135,6 +105,6 @@
   <p>Kotapinang, Labuhanbatu Selatan, Sumatera Utara</p>
   <p>© <span id="year">2026</span> Janiya Craft · Fitri Handayani</p>
 </div></footer>
-<script src="js/config.js"></script><script src="js/main.js" defer></script>
+<script src="js/config.js" defer></script><script src="js/products.js" defer></script><script src="js/main.js" defer></script>
 </body>
 </html>

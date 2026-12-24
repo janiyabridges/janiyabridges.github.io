@@ -1,30 +1,81 @@
-# Janiya Craft — Website & Portofolio
+# Janiya Craft
 
-Situs statis (HTML/CSS/JS murni, tanpa build step) untuk Janiya Craft dan portofolio Fitri Handayani.
+Website toko dan portofolio untuk **Janiya Craft**, usaha kerajinan tangan milik Fitri Handayani.
+*Dirangkai dengan hati, dibuat untukmu.*
+
+Situs statis dengan HTML, CSS, dan JavaScript murni. Tanpa framework dan tanpa proses build.
+
+## Fitur
+
+- Galeri buket dengan tab lini produk dan filter jenis
+- Tombol tanya harga yang membuka WhatsApp dengan nama dan kode produk
+- Alur pemesanan, pertanyaan umum, dan kontak
+- Halaman profil (`tentang.html`)
+- Responsif; hero muat dalam satu layar ponsel
+- Foto produk dua ukuran dan dimuat saat dibutuhkan
+- Animasi dimatikan bila pengguna memilih mengurangi gerakan
+
+## Menjalankan di komputer
+
+```bash
+python3 -m http.server
+```
+
+Buka http://localhost:8000.
 
 ## Struktur
+
 ```
-index.html            Halaman tunggal (beranda, koleksi, portofolio, tentang, cara pesan, kontak)
-css/tokens.css        Warna, font, ukuran (sesuai Brand Blueprint)
-css/base.css          Reset, tipografi, layout dasar
-css/components.css    Komponen: header, hero, skeleton katalog, timeline, FAQ, footer
-js/config.js          WhatsApp, nomor HP, Instagram, Facebook, email  <- EDIT DI SINI
-js/main.js            Navigasi, tab katalog, tautan kontak
-assets/img, icons     Gambar WebP teroptimasi, favicon, ikon PWA
-404.html · site.webmanifest · robots.txt · sitemap.xml
-scripts/configure.sh  Atur alamat situs sekali jalan
-.github/workflows     Deploy otomatis ke GitHub Pages
+index.html              Beranda, galeri, alur pesan, hubungi
+tentang.html            Profil Fitri Handayani
+404.html                Halaman tidak ditemukan
+css/style.css           Seluruh gaya; warna dan ukuran ada di :root
+js/config.js            WhatsApp, email, sapaan otomatis
+js/products.js          Data katalog
+js/main.js              Menu, galeri, filter, animasi
+assets/                 Gambar WebP dan ikon
+scripts/configure.sh    Mengatur alamat situs
+.github/workflows/      Deploy ke GitHub Pages
 ```
+
+## Mengubah isi
+
+### Kontak
+
+Ubah `js/config.js`. Nomor dan email juga tertulis di `index.html` dan `tentang.html` (data terstruktur dan tautan cadangan), jadi ganti di sana juga.
+
+### Produk
+
+Tambahkan satu baris di `js/products.js`:
+
+```js
+{"code": "BLM-36", "name": "Nama Produk", "cat": "bunga", "img": "nama-file", "desc": "Deskripsi singkat", "line": "BLM", "price": ""}
+```
+
+| Kolom | Isi |
+|---|---|
+| `cat` | `bunga`, `snack`, `uang`, `boneka`, atau `unik` |
+| `line` | `BLM`, `CHR`, `STC`, `TNY`, `GFT`, atau `DIY` |
+| `img` | Nama file foto tanpa `.webp` |
+| `price` | Misalnya `Rp75.000`. Kosong berarti tombol "Tanya harga" |
+
+Siapkan dua foto WebP dengan nama yang sama:
+
+- `assets/img/products/nama-file.webp` (800×1000)
+- `assets/img/products/sm/nama-file.webp` (400×500)
+
+> Saat ini baru lini Bloom yang berisi produk. Pilihan filter, pesan WhatsApp, dan teks alternatif foto masih khusus buket. Sesuaikan `js/main.js` sebelum menambah produk lini lain.
 
 ## Tayang di GitHub Pages
-1. **Atur alamat** (sekali saja), dari folder proyek:
-   - Project site: `./scripts/configure.sh https://USERNAME.github.io/NAMA-REPO`
-   - User site atau domain sendiri: `./scripts/configure.sh https://janiyacraft.com`
-2. Cek `js/config.js` (tautan WhatsApp `https://wa.me/+62...`, nomor HP, Instagram, Facebook, email).
-3. Buat repo di GitHub, lalu `git init && git add . && git commit -m "Situs Janiya Craft" && git branch -M main && git remote add origin <url-repo> && git push -u origin main`.
-4. Di repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Setiap push ke `main` otomatis tayang lewat `.github/workflows/pages.yml`.
-5. Domain sendiri: buat file `CNAME` berisi satu baris domain, atur DNS, lalu centang *Enforce HTTPS*.
 
-Semua path aset relatif, jadi situs jalan di subfolder repo maupun di domain utama. `.nojekyll` menonaktifkan pemrosesan Jekyll agar deploy lebih cepat.
+1. Atur alamat situs:
+   ```bash
+   ./scripts/configure.sh https://USERNAME.github.io/NAMA-REPO
+   # atau domain sendiri
+   ./scripts/configure.sh https://janiyacraft.com
+   ```
+2. Push ke branch `main`.
+3. Di repo, buka **Settings → Pages**, lalu pilih **Source: GitHub Actions**.
+4. Untuk domain sendiri, isi domain di **Settings → Pages → Custom domain**, atur DNS, lalu aktifkan **Enforce HTTPS**.
 
-Pratinjau lokal: `python3 -m http.server` lalu buka http://localhost:8000
+Setiap push ke `main` akan tayang otomatis.

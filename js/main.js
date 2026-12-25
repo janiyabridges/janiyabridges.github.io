@@ -60,7 +60,7 @@
     const src = `assets/img/products/`;
     li.innerHTML = `
       <div class="card__media"><img width="400" height="500" alt="Buket ${p.name}" loading="${i < 2 ? "eager" : "lazy"}" decoding="async"
-        sizes="(max-width:520px) 130px, 240px" srcset="${src}sm/${p.img}.webp 400w, ${src}${p.img}.webp 800w" src="${src}sm/${p.img}.webp"></div>
+        sizes="(max-width:335px) 240px, (max-width:520px) 45vw, 220px" srcset="${src}sm/${p.img}.webp 400w, ${src}${p.img}.webp 800w" src="${src}sm/${p.img}.webp"></div>
       <p class="card__code">${p.code}</p>
       <h3>${p.name}</h3>
       <p class="card__desc">${p.desc}</p>
